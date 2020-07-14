@@ -2,7 +2,7 @@
 
 This page demonstrates steps on how to set up WebSVF Bug Analysis tool on a remote machine with the help of [CodeServer](https://github.com/cdr/code-server)
 
-Before beginning to follow the steps below, ensure that:
+Before you start, ensure that:
 * You have access to AWS EC2 console.
 * A domain name has been acquired
 
