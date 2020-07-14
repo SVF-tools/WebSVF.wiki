@@ -28,7 +28,7 @@ SSH into your instance and run the following command to install code-server.
 curl -fsSL https://code-server.dev/install.sh | sh
 ```
 
-If you just want to check the installation process or other information (e.g. running code server) run the below command
+If you just want to check the installation process or other information (e.g. running code server) run:
 
 ```
 curl -fsSL https://code-server.dev/install.sh | sh -s -- --dry-run
