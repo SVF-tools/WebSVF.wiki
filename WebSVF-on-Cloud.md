@@ -17,7 +17,7 @@ On your AWS EC2 console, click on Launch Instance and choose following options f
 1. Launch!
 > A keypair needs to be selected for SSH purposes. You can create a new key pair before launching your instance or use existing ones if any.
 
-After you have successfully created the instance, you will need to [allocate an Elastic Ip Address](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html#using-instance-addressing-eips-allocating) and associate it with your EC2 instance. This IP needs to be added to your domain as an A type resource record. This will connect the domain to your instance which usually takes a few minutes however could take upto 48 hours.
+After you have successfully created the instance, you will need to [allocate an Elastic IP Address](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html#using-instance-addressing-eips-allocating) and associate it with your EC2 instance. This IP needs to be added to your domain as an A type resource record. This will connect the domain to your instance which usually takes a few minutes however could take upto 48 hours.
 
 Once you have done the above, you are ready to [connect to your instance via SSH](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html) and install code server.
 
