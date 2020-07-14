@@ -31,7 +31,7 @@ If you just want to check the installation process or other information (e.g. ru
 `curl -fsSL https://code-server.dev/install.sh | sh -s -- --dry-run`
 
 ## Step 3. Install and Setup Caddy
-Install Caddy on your EC2 Instance with the help of the commands below
+Install Caddy on your EC2 Instance using commands below:
 
 ```
 echo "deb [trusted=yes] https://apt.fury.io/caddy/ /" \
