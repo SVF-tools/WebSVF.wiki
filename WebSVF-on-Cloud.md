@@ -24,11 +24,15 @@ Once you have done the above, you are ready to [connect to your instance via SSH
 ## Step 2. Install Code Server in EC2 Instance
 SSH into your instance and run the following command to install code-server.
 
-`curl -fsSL https://code-server.dev/install.sh | sh`
+```
+curl -fsSL https://code-server.dev/install.sh | sh
+```
 
 If you just want to check the installation process or other information (e.g. running code server) run the below command
 
-`curl -fsSL https://code-server.dev/install.sh | sh -s -- --dry-run`
+```
+curl -fsSL https://code-server.dev/install.sh | sh -s -- --dry-run
+```
 
 ## Step 3. Install and Setup Caddy
 Install Caddy on your EC2 Instance using commands below:
