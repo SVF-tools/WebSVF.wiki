@@ -21,7 +21,7 @@ After you have successfully created the instance, you will need to [allocate an 
 
 Once you have done the above, you are ready to [connect to your instance via SSH](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AccessingInstancesLinux.html) and install code server.
 
-## Step 2. Install Code Server in EC2 Instance
+## Step 2. Install and Run Code Server on a EC2 Instance
 SSH into your instance and run the following command to install code-server.
 
 ```
@@ -34,6 +34,14 @@ If you just want to check the installation process or other information (e.g. ru
 curl -fsSL https://code-server.dev/install.sh | sh -s -- --dry-run
 ```
 
+To have systemd start code-server now and restart on boot:
+```  
+systemctl --user enable --now code-server
+```
+Or, if you don't want/need a background service you can run:
+```
+code-server
+```
 ## Step 3. Install and Setup Caddy
 Install Caddy on your EC2 Instance using commands below:
 
