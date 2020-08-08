@@ -1,3 +1,8 @@
+Install the WebSVF-backend:
+```
+sudo npm i -g @websvf/create-analysis
+```
+
 Once you have installed WebSVF on your system using the following command:
 ```
 sudo create-analysis -i
