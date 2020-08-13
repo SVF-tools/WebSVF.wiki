@@ -9,8 +9,7 @@ Before you start, ensure that:
 ## Step 1. Set up EC2 Instance on AWS
 On your AWS EC2 console, click on Launch Instance and choose following options for the steps:
 1. Amazon Machine Image (AMI): Ubuntu Server 18.04 LTS (HVM), SSD Volume Type - ami-0bc49f9283d686bab (64-bit x86)
-1. Instance Type: General purpose t2.micro (should be suffice)
-1. Instance details: leave as default
+1. Instance Type: General purpose t2.medium
 1. Add storage: Change Size to 20GiB (Free tier eligible)
 1. Add tags: optional
 1. Security: SSH, HTTP, HTTPS (click on Add rule to add each)
