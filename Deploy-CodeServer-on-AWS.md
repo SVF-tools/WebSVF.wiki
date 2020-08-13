@@ -66,6 +66,6 @@ Caddy needs to be reloaded by running `sudo systemctl reload caddy`
 
 * After all the above steps have been completed you can now [install WebSVF](https://github.com/SVF-tools/WebSVF#installation-guide) using the WebSVF CLI tool.
 
-* To ensure that your session runs indefinitely, run “screen” after you have installed all required components and running code server.
+* To ensure that your session runs indefinitely, run `screen` after you have installed all required components and running code server.
 
 ***
