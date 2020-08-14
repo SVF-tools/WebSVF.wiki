@@ -1,3 +1,21 @@
+# Compile you new SVF-example
+Open [SVF-Example](https://github.com/SVF-tools/SVF-example) directory:
+```
+cd ~/svf/SVF-example
+```
+Export environment variables to be able to compile SVF-example:
+```
+export SVF_DIR=/home/ubuntu/svf/svf-lib
+export LLVM_DIR=/home/ubuntu/llvm-clang/10/clang+llvm-10.0.0-x86_64-linux-gnu-ubuntu-18.04/
+```
+cmake the project (cmake -DCMAKE_BUILD_TYPE=Debug . for debug build)
+```
+cmake .
+```
+```
+make
+```
+
 # **Generate Analysis using Custom Backend (powered by SVF-Example & WebSVF-backend)**
 
 Generate the bitcode file for your program or project using clang (for a single .c file) or using wllvm's extract-bc command (for an entire C/C++ project) then run the following command from the same directory as the .bc file or specify the directory of the .bc file. 
