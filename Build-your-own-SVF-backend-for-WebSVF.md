@@ -1,4 +1,4 @@
-# Compile new SVF-example
+# Compile new SVF using SVF-example
 Open [SVF-Example](https://github.com/SVF-tools/SVF-example) directory:
 ```
 cd ~/svf/SVF-example
