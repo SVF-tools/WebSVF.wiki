@@ -41,7 +41,7 @@ cd pkg-config-0.26
 Export the environment path variables required for compiling the demo project:
 ```
 export LLVM_COMPILER=clang
-export LLVM_COMPILER_PATH=/home/ubuntu/llvm-clang/10/clang+llvm-10.0.0-x86_64-linux-gnu-ubuntu-18.04
+export LLVM_COMPILER_PATH=/home/ubuntu/llvm-clang/10/clang+llvm-10.0.0-x86_64-linux-gnu-ubuntu-18.04/bin
 ```
 
 Compile and Make the demo project:
