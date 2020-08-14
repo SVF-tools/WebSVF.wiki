@@ -47,7 +47,11 @@ Install Caddy on your EC2 Instance using commands below:
 ```
 echo "deb [trusted=yes] https://apt.fury.io/caddy/ /" \
     | sudo tee -a /etc/apt/sources.list.d/caddy-fury.list
+```
+```
 sudo apt update
+```
+```
 sudo apt install caddy
 ```
 Once Caddy server is installed, you need to set up the server from the caddy file located under /etc/caddy/Caddyfile. 
