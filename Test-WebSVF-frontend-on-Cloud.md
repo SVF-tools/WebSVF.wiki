@@ -5,16 +5,16 @@ Once you have setup a code-server environment on cloud using the Wiki Page, [Dep
 sudo npm i -g @websvf/create-analysis
 ```
 
+### Setup the correct environment for compiling the demo project (Install LLVM, Clang & WLLVM)
+```
+sudo create-analysis --setup-env
+```
+
 ### Install WebSVF on Cloud
 ```
 sudo create-analysis --cloud-install
 ```
 Refresh the webpage to see the extensions.
-
-### Setup the correct environment for compiling the demo project (Install LLVM, Clang & WLLVM)
-```
-sudo create-analysis --setup-env
-```
 
 ### Setup the demo Project
 
