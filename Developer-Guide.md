@@ -1,3 +1,10 @@
+### In this page:
+* [Prerequisites](#Prerequisites)
+* [Setting up WebSVF on AWS for Multi-User](#Setting-up-WebSVF-on-AWS-for-Multi-User)
+  * [Setup Task Definition](#Setup-Task-Definition)
+  * [Create Cluster](#Create-Cluster)
+  * [Check Launch Template](#Check-Launch-Template)
+
 ## **Prerequisites**
 1. **Git**
 2. **[Node.JS](https://nodejs.org/en/download/)**
@@ -20,9 +27,11 @@ ECS enable developers to make their application highly scalable, fast, and easy 
 
 Tasks within ECS are handled using [AWS SDK for Javascript](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/) which are created programatically during user signup. 
 
+<br />
+
 To Setup WebSVF on AWS ECS, you can follow the below steps:
 
-### 1. Setup Task Definition
+### Setup Task Definition
 
 > Task Definition is where you will configure your container. You will be able to select the docker image, CPU and memory allocation, launch type, IAM roles etc.
 
@@ -50,7 +59,10 @@ Also add the container by clicking on "Add Container". This is where you specify
 
 Then, click on "Create".
 
-### 2. Create Cluster
+<br />
+
+
+### Create Cluster
 
 > Cluster is basically just a group of tasks or services. More about clusters can be found [here](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/clusters.html)
 
@@ -75,7 +87,10 @@ You enter the values below for each fields:
 
 Click on "Create"
 
-### 3. Check Launch Template
+
+<br />
+
+### Check Launch Template
 
 After your Task Definition and Cluster have been setup, you will need to configure the Launch Template for EC2 Instances that our containers will be running on. 
 
@@ -90,6 +105,9 @@ To configure Launch Template, you will need to go the EC2 page, click on Launch 
 * Optional: Test the Launch Template by create a new EC2 instance using this Launch template on AWS console.
 
 That's it! AWS configuration set up is done. Everything else such as creating tasks upon new user signup, create new Instances to scale up our application is done using [AWS SDK for Javascript](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/).
+
+<br />
+
 
 ### **Next Steps:**
 * Clone the repository
