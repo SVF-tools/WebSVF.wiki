@@ -1,6 +1,6 @@
 ## **Prerequisites**
 1. **Git**
-2. **Node.JS (https://nodejs.org/en/download/)**
+2. **[Node.JS](https://nodejs.org/en/download/)**
 3. **Yarn** 
 	- Install on [Ubuntu](https://classic.yarnpkg.com/en/docs/install/#debian-stable)
 	- Install on MacOS: `brew install yarn`
