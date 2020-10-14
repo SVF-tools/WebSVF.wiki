@@ -29,7 +29,7 @@ This page generated the basic layout of the landing page.
   
   This file generates the cross-origin tab and the error box in landing page.
 
-* * genLandingPageAnalysis.js
+* genLandingPageAnalysis.js
   
   This file generates the bug-type-checkbox part and bug statistic table.
 
@@ -44,7 +44,7 @@ For bug-type-summary page, it mainly composed by bugTypeSummary.html, landingpag
 
 * landingPage.css
 
-  includes all element CSS in landing page and bugTypeSummary page.
+  Includes all element CSS in landing page and bugTypeSummary page.
 
 * genBugTypeSummary.js
 
