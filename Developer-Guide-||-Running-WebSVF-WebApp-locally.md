@@ -1,6 +1,6 @@
 ## **Running WebApp Locally**
 
-> Running the WebApp locally is not ideal, however this is a work around for times where prod I having issues.
+> Running the WebApp locally is not ideal, however this is a work around for times where cloud is having issues. the recommended way to run WebSVF locally is to run a docker instance locally using [this guide](https://github.com/SVF-tools/WebSVF/wiki/Developer-Guide-%7C%7C-Local-Development-Web-Server)
 
 **Before you follow the steps below, please ensure you have gone through and installed all the required software listed in our [Prerequisite](https://github.com/SVF-tools/WebSVF/wiki/Developer-Guide-%7C%7C-Prerequisite) page.**
 
