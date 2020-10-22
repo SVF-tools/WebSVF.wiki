@@ -49,7 +49,14 @@ For bug-type-summary page, it mainly composed by bugTypeSummary.html, landingpag
 * genBugTypeSummary.js
 
   Generate three different bug type tabs and summary tabs.
+  
+  If you want to change the different error type's tab content or layout, you should check the make_pill object firstly. It will generate the tab which contains the error type summary content.
 
+![](https://i.imgur.com/dZjXRwP.png)
+  
+  Then you can check the code between line 110 to line 205, the function will generate different type error box according to the bugReportJSON.js data.
+
+ ![syntext error box generate function](https://i.imgur.com/iLcYEM8.png)
 # File Report
 
   For file-report page, It mainly composed by file-report.html, file-report.js, drawErrlines.js, fileReport.css and leader-line-pseudo_code.js. 
