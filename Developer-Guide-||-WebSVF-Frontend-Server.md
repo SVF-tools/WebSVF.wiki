@@ -84,4 +84,4 @@ For bug-type-summary page, it mainly composed by bugTypeSummary.html, landingpag
 
  If you want to change the stack trace lines, you should check the dreawErrLines.js, the function ad_arrLines will generate these stack trace Lines. The line.obj and line_clr can change these lines' style.
 
-![](![](https://i.imgur.com/tgYTyDw.png))
+![](https://i.imgur.com/tgYTyDw.png))
