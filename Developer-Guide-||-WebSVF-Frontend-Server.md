@@ -35,7 +35,12 @@ This page generated the basic layout of the landing page.
  
   The code below generated the error tab body template.
 
-  https://i.imgur.com/x5pmvKR.png
+  ![] (https://i.imgur.com/x5pmvKR.png) 
+  
+  The code below generates the cross-origin description
+  
+  ![](https://i.imgur.com/471RR7H.png)
+
   
   The code below generates the syntax error boxes 
 
