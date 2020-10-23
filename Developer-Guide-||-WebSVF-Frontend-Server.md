@@ -28,6 +28,11 @@ This page generated the basic layout of the landing page.
 * genLandingPageFiles.js
   
   This file generates the cross-origin tab and the error box in the landing page.
+ 
+ ![](https://i.imgur.com/hHJjcDr.png)
+  This code generates the pill tab which contains the test file name as tab header.
+
+ 
 
 * genLandingPageAnalysis.js
   
