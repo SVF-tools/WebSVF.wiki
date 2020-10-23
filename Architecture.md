@@ -1,1 +1,1 @@
-placeholder
+<img src='https://github.com/SVF-tools/WebSVF/blob/master/docs/Architecture.png?raw=true' width='720'/>
