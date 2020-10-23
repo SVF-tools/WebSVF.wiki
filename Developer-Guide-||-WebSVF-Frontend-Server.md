@@ -41,7 +41,7 @@ This page generated the basic layout of the landing page.
   If you want to change the bug statistic table, you should check the code below:
   Table initial code:
 
-  https://i.imgur.com/Sdu0ZxT.png
+  ![](https://i.imgur.com/Sdu0ZxT.png)
 
 # Bug Type Summary
 
