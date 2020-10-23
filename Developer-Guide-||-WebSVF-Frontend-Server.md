@@ -27,12 +27,21 @@ This page generated the basic layout of the landing page.
 
 * genLandingPageFiles.js
   
-  This file generates the cross-origin tab and the error box in landing page.
+  This file generates the cross-origin tab and the error box in the landing page.
 
 * genLandingPageAnalysis.js
   
   This file generates the bug-type-checkbox part and bug statistic table.
+  
+  If you want to change the checkbox component part code, you should check the code below
+  Checkbox Initial code:
+  
+  ![](https://i.imgur.com/wo5WmJZ.png)
 
+  If you want to change the bug statistic table, you should check the code below:
+  Table initial code:
+
+  https://i.imgur.com/Sdu0ZxT.png
 
 # Bug Type Summary
 
