@@ -1,5 +1,5 @@
 ## Architecture Diagram 
-<img src='https://github.com/SVF-tools/WebSVF/blob/master/docs/Architecture.png?raw=true' width='720'/>
+<img src='https://github.com/SVF-tools/WebSVF/blob/master/docs/ArchitectureV3.png?raw=true' width='720'/>
 
 The above architecture diagram shows the key components of WebSVF including the landing page, AWS services and the Docker image
 
