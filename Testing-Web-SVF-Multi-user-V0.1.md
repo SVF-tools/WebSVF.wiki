@@ -3,7 +3,7 @@
 
 Everything is browser based. i.e. no backend node app handling AWS requests.
 
-1. Go to http://ec2-52-62-250-159.ap-southeast-2.compute.amazonaws.com:3000/#/
+1. Go to http://websvf.tools/#/
 2. Click on Login
 3. Click Signup (Multi user does not work with GitHub or google signups currently. This will be added in phase 2 if phase 1 passes the test)
 4. Enter the required details and click Sign up
